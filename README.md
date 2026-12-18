@@ -117,27 +117,6 @@ Plataforma interativa de aprendizagem sobre primeiros socorros, desenvolvida par
 ---
 
 <!-- ================================================== -->
-<!-- ESTATÍSTICAS -->
-<!-- ================================================== -->
-
- Estatísticas do GitHub
-
-<p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=pece-borges&show_icons=true&theme=dark&bg_color=101820&title_color=16A36A&icon_color=16A36A&text_color=FFFFFF&hide_border=true"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=pece-borges&layout=compact&theme=dark&bg_color=101820&title_color=16A36A&text_color=FFFFFF&hide_border=true"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=pece-borges&theme=dark&background=101820&ring=16A36A&fire=16A36A&currStreakLabel=16A36A&hide_border=true"
-  />
-</p>
 
 ---
 
