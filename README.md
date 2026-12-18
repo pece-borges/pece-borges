@@ -4,9 +4,10 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/pece-borges/pece-borges/main/assets/banner-pixel.gif"
+    src="./assets/banner-programador-biblioteca.gif"
     width="100%"
-    alt="Paisagem animada em pixel art"/>
+    alt="Daniel programando em uma biblioteca"
+  />
 </p>
 
 <h1 align="center">Olá! Eu sou Daniel Borges 👋</h1>
