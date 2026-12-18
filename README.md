@@ -30,19 +30,17 @@
 <!-- SOBRE MIM -->
 <!-- ================================================== -->
 
- Sobre mim
+  Sobre mim
 
-Sou estudante de **Engenharia de Software**, interessado em desenvolvimento de sistemas, tecnologia e construção de soluções que possam resolver problemas reais.
+Sou estudante de **Engenharia de Software (EAD)** e desenvolvedor autodidata. 
+Meu foco não é só estudar teoria, é **construir produtos reais e colocar no ar**.
 
-Gosto de transformar ideias em projetos, explorar novas tecnologias e aprender através da prática.
-
-Atualmente, estou direcionando meus estudos para o desenvolvimento Full Stack, buscando aprimorar meus conhecimentos em desenvolvimento web, programação, bancos de dados e Engenharia de Software.
-
--  Graduando em Engenharia de Software.
--  Foco em desenvolvimento Full Stack.
--  Desenvolvendo projetos próprios.
--  Aprendizado contínuo e desenvolvimento de habilidades técnicas.
--  Objetivo: construir minha carreira como desenvolvedor de software.
+- **Nova Russas - CE** | Buscando **estágio remoto** em desenvolvimento
+- Construí o **Lokal**, um SaaS multi-empresa para delivery de mercados, com painel administrativo, gestão de pedidos, catálogo e atendimento via chat. Já está publicado na Vercel.
+- Desenvolvendo o **Pensa Rápido**, plataforma educacional de primeiros socorros baseada nas diretrizes do Ministério da Saúde, com aula teórica, quiz e jogo prático.
+- Próximo projeto: **Tradutor Libras <-> Português** com avatar e visão computacional para reconhecimento de sinais.
+- Atualmente aprendendo: **Python e banco de dados** para evoluir no back-end.
+- Objetivo: conseguir meu primeiro estágio remoto e evoluir como desenvolvedor Full Stack entregando soluções que resolvem problemas reais.
 
 ---
 
